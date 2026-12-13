@@ -1,0 +1,1 @@
+# ZelenTrace-GENAI-Challenge-2026
