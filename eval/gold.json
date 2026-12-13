@@ -1,0 +1,30 @@
+[
+ {
+  "type": "removal",
+  "latin_name": "Platanus acerifolia",
+  "quantity": 2,
+  "parcel_id": "1234/5",
+  "lat": 41.9961,
+  "lon": 21.4314
+ },
+ {
+  "type": "removal",
+  "latin_name": "Tilia cordata",
+  "quantity": 1,
+  "parcel_id": "1234/5",
+  "lat": 41.9964,
+  "lon": 21.4319
+ },
+ {
+  "type": "removal",
+  "latin_name": "Betula pendula",
+  "quantity": 1,
+  "parcel_id": "1234/5"
+ },
+ {
+  "type": "replacement_obligation",
+  "quantity": 12,
+  "parcel_id": "1234/5",
+  "deadline_months": 18
+ }
+]

@@ -1,0 +1,69 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     21.431404,
+     41.996102
+    ]
+   },
+   "properties": {
+    "tree_id": "SYN-T001",
+    "latin_name": "Platanus acerifolia",
+    "parcel_id": "1234/5",
+    "status": "active"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     21.431388,
+     41.996095
+    ]
+   },
+   "properties": {
+    "tree_id": "SYN-T002",
+    "latin_name": "Platanus acerifolia",
+    "parcel_id": "1234/5",
+    "status": "active"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     21.43193,
+     41.99642
+    ]
+   },
+   "properties": {
+    "tree_id": "SYN-T003",
+    "latin_name": "Tilia platyphyllos",
+    "parcel_id": "1234/5",
+    "status": "active"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     21.4319,
+     41.9964
+    ]
+   },
+   "properties": {
+    "tree_id": "SYN-T004",
+    "latin_name": "Betula pendula",
+    "parcel_id": "1234/5",
+    "status": "removed"
+   }
+  }
+ ]
+}
